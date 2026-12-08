@@ -10,7 +10,7 @@ if BANNER.exists():
 else:
     st.markdown(
         f"<div class='vp-header'><div class='vp-title' style='font-size:2.2rem'>VidaPlena CDMX</div>"
-        f"<div class='vp-sub'>Bienestar y cuidado para nuestros adultos mayores</div></div>",
+        f"<div class='vp-sub'>Bienestar y cuidado para personas adultas mayores</div></div>",
         unsafe_allow_html=True)
 
 st.markdown(f"<h1 style='margin:.4rem 0 0 0'>VidaPlena CDMX</h1>", unsafe_allow_html=True)
