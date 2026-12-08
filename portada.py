@@ -70,7 +70,7 @@ def panel_html() -> str:
 <div class='vp-portada'>
   <img src='{_archivo_uri(ico)}' style='width:34%' alt='VidaPlena CDMX'/>
   <div style='margin:.8rem 0 .6rem'><img src='{_archivo_uri(nom)}' style='width:88%' alt='VidaPlena CDMX'/></div>
-  <div class='s'>Bienestar y cuidado para nuestros adultos mayores</div>
+  <div class='s'>Bienestar y cuidado para personas adultas mayores</div>
   <img src='{_archivo_uri(sky)}' style='width:92%' alt='Ciudad de México'/>
   <div class='f'>Una ciudad que cuida a quienes siempre nos han dado más vida</div>
 </div>"""
@@ -78,7 +78,7 @@ def panel_html() -> str:
 <div class='vp-portada'>
   <img src='{_uri(LOGO_SVG)}' style='width:62%' alt='VidaPlena CDMX'/>
   <div class='t'>VidaPlena <span>CDMX</span></div>
-  <div class='s'>Bienestar y cuidado para nuestros adultos mayores</div>
+  <div class='s'>Bienestar y cuidado para personas adultas mayores</div>
   <img src='{_uri(SKYLINE_SVG)}' style='width:96%' alt='Ciudad de México'/>
   <div class='f'>Una frase</div>
 </div>""".replace("Una frase", "Una ciudad que cuida a quienes siempre nos han dado más vida")
